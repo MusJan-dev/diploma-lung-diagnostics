@@ -1,0 +1,6 @@
+Figma прототипі (көру рұқсаты ашық):
+Дизайн файлы: https://www.figma.com/design/rECRFaa9RdX810Kv6cuaHa
+Прототипті көрсету (Present): https://www.figma.com/proto/rECRFaa9RdX810Kv6cuaHa?node-id=2-2&starting-point-node-id=2%3A2
+
+Сценарийлер: «Рентгенолог сценарийі» (S-01 басталады), «Емдеуші дәрігер сценарийі» (S-07), «Әкімші сценарийі» (S-10).
+Экрандардың PNG суреттері: diagrams/ui/
